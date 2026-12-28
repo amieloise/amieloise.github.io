@@ -4,7 +4,7 @@ title: Ami Farthing
 ---
 
 # Ami Farthing
-## Mechanical Engineering Graduate Student
+### Mechanical Engineering Graduate Student
 
 ![Big project photo](images/HOTFIRE.jpeg){: .wide}
 
