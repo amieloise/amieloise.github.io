@@ -1,19 +1,23 @@
 ---
 layout: project
-title: Project one
-summary: One sentence on what it is and what you did.
-image: images/project.svg
+title: Flight Oxidiser Tank
+summary: ARES' first ever student researched and designed pressure vessel, created for our first hybrid rocket.
+image: images/tank iso.png
 order: 1
 ---
 
-## What it was
+## Overview
 
-A couple of sentences on the project and why you were doing it.
+This page is a work in progress. Come back later
 
-## What I did
+## Tank Design
 
 Your part specifically. Design, analysis, testing, whatever it was.
 
-## How it went
+## Tank Manufacture
 
 Results, what broke, and what you'd change next time.
+
+## Testing and Use
+
+
