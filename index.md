@@ -5,10 +5,10 @@ title: Ami Farthing
 
 # Ami Farthing
 
-![Big project photo](images/hero.svg){: .wide}
+![Big project photo](images/HOTFIRE.jpeg){: .wide}
 
 <div class="col about" markdown="1">
-![Ami Farthing](images/headshot.svg)
+![Ami Farthing](images/headshot.JPG)
 
 <div markdown="1">
 I'm currently the Team Lead at ARES Rocketry Team, where we're testing our first ever hybrid rocket with a novel side-hatch recovery system. Before that I designed ARES first Student Researched and Designed (SRAD) pressure vessel.
