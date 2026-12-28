@@ -3,7 +3,7 @@ layout: default
 title: Ami Farthing
 ---
 
-# Hi, I'm Ami Farthing. I study mechanical engineering in Melbourne and I like building rockets.
+# Ami Farthing
 
 ![Big project photo](images/hero.svg){: .wide}
 
@@ -11,7 +11,7 @@ title: Ami Farthing
 ![Ami Farthing](images/headshot.svg)
 
 <div markdown="1">
-I'm currently the Team Lead at ARES Rocketry Team, where we're testing our first ever hybrid rocket. Before that I was Fluids Lead and a Propulsion Engineer.
+I'm currently the Team Lead at ARES Rocketry Team, where we're testing our first ever hybrid rocket with a novel side-hatch recovery system. Before that I designed ARES first Student Researched and Designed (SRAD) pressure vessel.
 
 I've put some of the things I've worked on over on the [projects page](projects.html).
 
