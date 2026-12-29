@@ -12,7 +12,7 @@ order: 3
 
 I competed in the F1 in Schools competition (now called [STEM Racing](https://www.stemracing.com/)) in 2019 and 2020. Groups of 3-6 work together to design a miniature, CO2 cartridge powered F1 car to race down a 20 metre track. Alongside this, several competition deliverables including a technical portfolio, operational portfolio, trade display and verbal presentation must be submitted.
 
-![Painting](images/painting car.jpeg) {: .side}
+![Painting](images/painting car.jpeg){: .side}
 
 ## What I did
 
