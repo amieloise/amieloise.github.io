@@ -28,12 +28,20 @@ The other major decision to be made was the internal geometry. The three main op
 
 ### Port Geometry
 
+### FEA
+
 ## Tank Manufacture
 
-![Tank Drawing](images/tank_drawing.png) {: .wide}
+![Tank Drawing](images/tank_drawing.png)
 
 Difficulties welding, tolerancing, drawings
 
 ## Testing and Use
 
+![Tank Hydro Test](images/tank hydro test.png)
 
+The welded joints were radiographed to ensure they passed as Class 1 welds ahead of hydrostatic testing. The tank has been hydrostatically tested multiple times, initially to 1.5x MEOP to verify the weld joints, and then to 80 bar after the threads were retapped to confirm the ports were leak tight with the relevant fittings (see the [on-rocket fluids system](project-2.html) I designed around the tank). It passed all tests with no damage. 
+
+![Tank Frosted](images/Tank frost still.jpg)
+
+The tank was first used at a static engine test on 11 October 2026. This was its first use at the operating conditions expected at a launch, including temperatures as low as 0ºC and nitrous oxide pressures of up to 50 bar. The tank performed nominally with no noticeable leaks and was structurally sound during testing. Future testing will include more static engine tests and it will be involved in flight testing, which will test its strength as a structural component of the rocket. 
