@@ -6,9 +6,9 @@ image: images/tank_drawing.png
 order: 1
 ---
 
-## Overview
-
 ![Odyssey](images/odyssey.JPG){: .side}
+
+## Overview
 
 The Flight Oxidiser Tank is a structural pressure vessel within ARES' first ever hybrid rocket, Odyssey. It houses the motor's oxidiser, nitrous oxide, with a Maximum Expected Operating Pressure (MEOP) of up to 65 bar, is designed with reference to AS1210:2010 and ASME BPVC and forms the centrepiece of the on-rocket fluids system. 
 
