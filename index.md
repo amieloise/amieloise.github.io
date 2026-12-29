@@ -10,6 +10,7 @@ title: Ami Farthing
 ![Big project photo](images/HOTFIRE.jpeg){: .wide}
 
 <div class="col about" markdown="1">
+  
 ![Ami Farthing](images/headshot.jpg)
 
 <div markdown="1">
