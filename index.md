@@ -19,7 +19,9 @@ I'm currently the Team Lead at ARES Rocketry Team, where we're testing our first
 I've put some of the things I've worked on over on the [projects page](projects.html).
 
 [Email me](mailto:ami.farthing@gmail.com) or find me on [LinkedIn](https://linkedin.com/in/amifarthing).
+</div>
 
 ![](images/tank wireframe.png){: .wire}
+
 </div>
-</div>
+
