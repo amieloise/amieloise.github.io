@@ -2,7 +2,7 @@
 layout: project
 title: Flight Oxidiser Tank
 summary: ARES' first ever student researched and designed pressure vessel, created for our first hybrid rocket.
-image: images/tank drawing.png
+image: images/tank_drawing.png
 order: 1
 ---
 
@@ -18,7 +18,11 @@ My scope was the fluids side of the vessel; I designed the entire piece except f
 
 ### Tank Architecture
 
-Including welded vs non welded, material choice, and semi ellipsoidal head.
+There were several possible options for tank architecture, with the most common in rocketry including welded aluminium, bolted aluminium, composite overwrapped aluminium, and composite overwrapped with no metal liner. Composite overwrapped pressure vessels were initially ruled out due to high developmental risk and lack of composites facilities available. Welded aluminium had a higher manufacturing complexity, however greater ease of use and lower parts count compared to bolted aluminium. Welded pressure vessels also require a lower safety factor as compared to bolted vessels with respect to AS1210:2010 (3.5 vs 4). Aluminium 6061-T6 was the chosen material due to availability, strength-to-weight ratio, and ability to be welded. 
+
+The other major decision to be made was the internal geometry. The three main options considered were hemispherical, semi-ellipsoidal (2:1 ratio), and flat. These were evaluated on the basis of wall thickness requirement and material required to machine. 
+
+** INSERT CALCS HERE **
 
 ### Wall Thickness
 
